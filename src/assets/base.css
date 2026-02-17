@@ -1,0 +1,125 @@
+/* Institutional Color Palette & Design Tokens */
+:root {
+  /* Brand Colors */
+  --color-navy-dark: #0a1f44;
+  --color-navy-medium: #162e5c;
+  --color-navy-light: #2a477a;
+
+  --color-accent-gold: #c5a065; /* Subtle institutional accent */
+  --color-accent-red: #8a1f1f; /* For errors/alerts */
+  --color-accent-blue: #005ea2; /* Link/Action blue */
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-gray-50: #f8f9fa;
+  --color-gray-100: #e9ecef;
+  --color-gray-200: #dee2e6;
+  --color-gray-300: #ced4da;
+  --color-gray-600: #6c757d;
+  --color-gray-800: #343a40;
+  --color-black: #000000;
+
+  /* Typography */
+  --font-family-sans:
+    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-family-serif: 'Merriweather', 'Georgia', serif;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-xxl: 3rem;
+
+  /* Borders & Radius */
+  --border-radius-sm: 2px;
+  --border-radius-md: 4px; /* Minimal radius for professional look */
+  --border-color: var(--color-gray-200);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  position: relative;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-gray-800);
+  background: var(--color-gray-50);
+  font-family: var(--font-family-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-sans);
+  color: var(--color-navy-dark);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: var(--spacing-md);
+}
+
+h1 {
+  font-size: 2rem;
+}
+h2 {
+  font-size: 1.5rem;
+}
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-accent-blue);
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--color-navy-dark);
+  text-decoration: underline;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.text-navy {
+  color: var(--color-navy-dark);
+}
+.bg-navy {
+  background-color: var(--color-navy-dark);
+  color: white;
+}
